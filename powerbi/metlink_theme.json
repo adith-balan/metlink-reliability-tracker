@@ -1,0 +1,74 @@
+{
+  "name": "Metlink Reliability Tracker",
+  "dataColors": [
+    "#2A9D8F",
+    "#E9A23B",
+    "#E76F51",
+    "#3D5A80",
+    "#98C1D9",
+    "#8D99AE",
+    "#6A4C93",
+    "#264653"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2A44",
+  "tableAccent": "#2A9D8F",
+  "good": "#2A9D8F",
+  "neutral": "#E9A23B",
+  "bad": "#E76F51",
+  "maximum": "#2A9D8F",
+  "center": "#E9A23B",
+  "minimum": "#E76F51",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2A44"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2A44"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2A44"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#5B6476"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E3E7EE" } },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}
